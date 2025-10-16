@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<organization:Organization xmlns:organization="http://documentation.bonitasoft.com/organization-xml-schema/1.1">
+  
+  <!-- USUARIOS -->
+  <users>
+    <!-- Usuario administrador del sistema -->
+    <user userName="walter.bates">
+      <firstName>Walter</firstName>
+      <lastName>Bates</lastName>
+      <title>Mr</title>
+      <jobTitle>System Administrator</jobTitle>
+      <professionalData>
+        <email>admin@projectplanning.org</email>
+        <phoneNumber>+1-555-0100</phoneNumber>
+        <faxNumber>+1-555-0101</faxNumber>
+        <building>Admin Center</building>
+        <address>1 Management Plaza</address>
+        <zipCode>10001</zipCode>
+        <city>Admin City</city>
+        <state>AC</state>
+        <country>United States</country>
+      </professionalData>
+      <metaDatas>
+        <metaData name="organizationType">admin</metaData>
+        <metaData name="website">www.projectplanning.org</metaData>
+      </metaDatas>
+      <enabled>true</enabled>
+      <password encrypted="false">bpm</password>
+    </user>
+
+    <!-- ONG Verde Futuro -->
+    <user userName="ong.verde.futuro">
+      <firstName>Verde</firstName>
+      <lastName>Futuro NGO</lastName>
+      <title>Org</title>
+      <jobTitle>Environmental Organization</jobTitle>
+      <professionalData>
+        <email>contacto@verdefuturo.org</email>
+        <phoneNumber>+1-555-0201</phoneNumber>
+        <faxNumber>+1-555-0202</faxNumber>
+        <building>Green Building</building>
+        <address>123 Eco Street</address>
+        <zipCode>10002</zipCode>
+        <city>Green City</city>
+        <state>GC</state>
+        <country>United States</country>
+      </professionalData>
+      <metaDatas>
+        <metaData name="organizationType">environmental</metaData>
+        <metaData name="website">www.verdefuturo.org</metaData>
+        <metaData name="foundedYear">2018</metaData>
+      </metaDatas>
+      <enabled>true</enabled>
+      <password encrypted="false">verde123</password>
+    </user>
+
+    <!-- Fundación Ayuda Social -->
+    <user userName="fundacion.ayuda.social">
+      <firstName>Fundación Ayuda</firstName>
+      <lastName>Social</lastName>
+      <title>Org</title>
+      <jobTitle>Social Development Foundation</jobTitle>
+      <professionalData>
+        <email>info@ayudasocial.org</email>
+        <phoneNumber>+1-555-0301</phoneNumber>
+        <faxNumber>+1-555-0302</faxNumber>
+        <building>Community Center</building>
+        <address>456 Community Avenue</address>
+        <zipCode>10003</zipCode>
+        <city>Social City</city>
+        <state>SC</state>
+        <country>United States</country>
+      </professionalData>
+      <metaDatas>
+        <metaData name="organizationType">social</metaData>
+        <metaData name="website">www.ayudasocial.org</metaData>
+        <metaData name="foundedYear">2015</metaData>
+      </metaDatas>
+      <enabled>true</enabled>
+      <password encrypted="false">ayuda123</password>
+    </user>
+
+    <!-- Tech Volunteers -->
+    <user userName="tech.volunteers">
+      <firstName>Tech</firstName>
+      <lastName>Volunteers</lastName>
+      <title>Org</title>
+      <jobTitle>Technology Volunteers Network</jobTitle>
+      <professionalData>
+        <email>hello@techvolunteers.org</email>
+        <phoneNumber>+1-555-0401</phoneNumber>
+        <faxNumber>+1-555-0402</faxNumber>
+        <building>Innovation Hub</building>
+        <address>789 Innovation Boulevard</address>
+        <zipCode>10004</zipCode>
+        <city>Tech City</city>
+        <state>TC</state>
+        <country>United States</country>
+      </professionalData>
+      <metaDatas>
+        <metaData name="organizationType">technology</metaData>
+        <metaData name="website">www.techvolunteers.org</metaData>
+        <metaData name="foundedYear">2020</metaData>
+      </metaDatas>
+      <enabled>true</enabled>
+      <password encrypted="false">tech123</password>
+    </user>
+
+    <!-- Educación para Todos -->
+    <user userName="educacion.para.todos">
+      <firstName>Educación para</firstName>
+      <lastName>Todos</lastName>
+      <title>Org</title>
+      <jobTitle>Education Access Foundation</jobTitle>
+      <professionalData>
+        <email>contacto@educacionparatodos.org</email>
+        <phoneNumber>+1-555-0501</phoneNumber>
+        <faxNumber>+1-555-0502</faxNumber>
+        <building>Education Center</building>
+        <address>321 Learning Street</address>
+        <zipCode>10005</zipCode>
+        <city>Education City</city>
+        <state>EC</state>
+        <country>United States</country>
+      </professionalData>
+      <metaDatas>
+        <metaData name="organizationType">education</metaData>
+        <metaData name="website">www.educacionparatodos.org</metaData>
+        <metaData name="foundedYear">2017</metaData>
+      </metaDatas>
+      <enabled>true</enabled>
+      <password encrypted="false">edu123</password>
+    </user>
+
+    <!-- Salud Comunitaria -->
+    <user userName="salud.comunitaria">
+      <firstName>Salud</firstName>
+      <lastName>Comunitaria</lastName>
+      <title>Org</title>
+      <jobTitle>Community Health Organization</jobTitle>
+      <professionalData>
+        <email>info@saludcomunitaria.org</email>
+        <phoneNumber>+1-555-0601</phoneNumber>
+        <faxNumber>+1-555-0602</faxNumber>
+        <building>Health Center</building>
+        <address>654 Wellness Avenue</address>
+        <zipCode>10006</zipCode>
+        <city>Health City</city>
+        <state>HC</state>
+        <country>United States</country>
+      </professionalData>
+      <metaDatas>
+        <metaData name="organizationType">health</metaData>
+        <metaData name="website">www.saludcomunitaria.org</metaData>
+        <metaData name="foundedYear">2019</metaData>
+      </metaDatas>
+      <enabled>true</enabled>
+      <password encrypted="false">salud123</password>
+    </user>
+  </users>
+
+  <!-- ROLES -->
+  <roles>
+    <role name="member">
+      <displayName>Member</displayName>
+      <description>Miembro regular de una organización</description>
+    </role>
+    <role name="manager">
+      <displayName>Manager</displayName>
+      <description>Gerente de organización</description>
+    </role>
+    <role name="admin">
+      <displayName>Administrator</displayName>
+      <description>Administrador del sistema</description>
+    </role>
+    <role name="collaborator">
+      <displayName>Collaborator</displayName>
+      <description>Colaborador en proyectos</description>
+    </role>
+  </roles>
+
+  <!-- GRUPOS -->
+  <groups>
+    <!-- Grupo principal de ONGs -->
+    <group name="ONGs">
+      <displayName>Organizaciones No Gubernamentales</displayName>
+      <description>Grupo principal de ONGs registradas en el sistema</description>
+    </group>
+    
+    <!-- Subgrupos por tipo de ONG -->
+    <group name="ONGs_Ambientales" parentPath="/ONGs">
+      <displayName>ONGs Ambientales</displayName>
+      <description>Organizaciones enfocadas en medio ambiente y sostenibilidad</description>
+    </group>
+    
+    <group name="ONGs_Sociales" parentPath="/ONGs">
+      <displayName>ONGs Sociales</displayName>
+      <description>Organizaciones enfocadas en desarrollo social y comunitario</description>
+    </group>
+    
+    <group name="ONGs_Educativas" parentPath="/ONGs">
+      <displayName>ONGs Educativas</displayName>
+      <description>Organizaciones enfocadas en educación y capacitación</description>
+    </group>
+    
+    <group name="ONGs_Salud" parentPath="/ONGs">
+      <displayName>ONGs de Salud</displayName>
+      <description>Organizaciones enfocadas en salud comunitaria</description>
+    </group>
+    
+    <group name="ONGs_Tecnologia" parentPath="/ONGs">
+      <displayName>ONGs de Tecnología</displayName>
+      <description>Organizaciones que brindan servicios tecnológicos</description>
+    </group>
+
+    <!-- Grupo de administradores -->
+    <group name="Administradores">
+      <displayName>Administradores del Sistema</displayName>
+      <description>Administradores que gestionan la plataforma</description>
+    </group>
+
+    <!-- Grupo de colaboradores -->
+    <group name="Colaboradores">
+      <displayName>Colaboradores y Voluntarios</displayName>
+      <description>Personas que colaboran en proyectos sin ser ONGs principales</description>
+    </group>
+  </groups>
+
+  <!-- MEMBRESÍAS (Asignación de usuarios a grupos con roles) -->
+  <memberships>
+    <!-- Administrador del sistema -->
+    <membership>
+      <userName>walter.bates</userName>
+      <roleName>admin</roleName>
+      <groupName>Administradores</groupName>
+    </membership>
+    
+    <!-- También como manager del grupo principal de ONGs para supervisión -->
+    <membership>
+      <userName>walter.bates</userName>
+      <roleName>manager</roleName>
+      <groupName>ONGs</groupName>
+    </membership>
+
+    <!-- ONGs Ambientales -->
+    <membership>
+      <userName>ong.verde.futuro</userName>
+      <roleName>member</roleName>
+      <groupName>ONGs_Ambientales</groupName>
+      <groupParentPath>/ONGs</groupParentPath>
+    </membership>
+    
+    <!-- ONGs Sociales -->
+    <membership>
+      <userName>fundacion.ayuda.social</userName>
+      <roleName>member</roleName>
+      <groupName>ONGs_Sociales</groupName>
+      <groupParentPath>/ONGs</groupParentPath>
+    </membership>
+    
+    <!-- ONGs de Salud -->
+    <membership>
+      <userName>salud.comunitaria</userName>
+      <roleName>member</roleName>
+      <groupName>ONGs_Salud</groupName>
+      <groupParentPath>/ONGs</groupParentPath>
+    </membership>
+    
+    <!-- ONGs Educativas -->
+    <membership>
+      <userName>educacion.para.todos</userName>
+      <roleName>member</roleName>
+      <groupName>ONGs_Educativas</groupName>
+      <groupParentPath>/ONGs</groupParentPath>
+    </membership>
+    
+    <!-- Colaboradores tecnológicos -->
+    <membership>
+      <userName>tech.volunteers</userName>
+      <roleName>collaborator</roleName>
+      <groupName>Colaboradores</groupName>
+    </membership>
+    
+    <!-- También en ONGs de Tecnología -->
+    <membership>
+      <userName>tech.volunteers</userName>
+      <roleName>member</roleName>
+      <groupName>ONGs_Tecnologia</groupName>
+      <groupParentPath>/ONGs</groupParentPath>
+    </membership>
+
+    <!-- Todas las ONGs también son miembros del grupo principal -->
+    <membership>
+      <userName>ong.verde.futuro</userName>
+      <roleName>member</roleName>
+      <groupName>ONGs</groupName>
+    </membership>
+    
+    <membership>
+      <userName>fundacion.ayuda.social</userName>
+      <roleName>member</roleName>
+      <groupName>ONGs</groupName>
+    </membership>
+    
+    <membership>
+      <userName>salud.comunitaria</userName>
+      <roleName>member</roleName>
+      <groupName>ONGs</groupName>
+    </membership>
+    
+    <membership>
+      <userName>educacion.para.todos</userName>
+      <roleName>member</roleName>
+      <groupName>ONGs</groupName>
+    </membership>
+    
+    <membership>
+      <userName>tech.volunteers</userName>
+      <roleName>member</roleName>
+      <groupName>ONGs</groupName>
+    </membership>
+  </memberships>
+
+</organization:Organization>

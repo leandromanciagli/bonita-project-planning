@@ -1,0 +1,25 @@
+# Archivos temporales de Bonita y H2
+app/h2_database/
+app/logs/
+app/bonita_home/
+app/temp/
+app/work/
+*.log
+*.bak
+*.lock
+
+# Archivos de Eclipse / Bonita Studio
+.metadata/
+.settings/
+.recommenders/
+target/
+bin/
+
+# Configuración local
+*.classpath
+*.project
+*.prefs
+
+# Otros
+.DS_Store
+Thumbs.db
