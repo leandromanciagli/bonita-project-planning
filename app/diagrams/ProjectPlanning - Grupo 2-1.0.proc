@@ -1066,6 +1066,35 @@
         <value xmi:type="expression:Expression" xmi:id="_ZeTfb49xEfCeJvFrjMV0Sw" content="" returnTypeFixed="true"/>
       </searchIndexes>
     </elements>
+    <elements xmi:type="process:Pool" xmi:id="_cPYDIKrsEfCk37BIyNQfOQ" name="POOL DE PRUEBA">
+      <formMapping xmi:type="process:FormMapping" xmi:id="_cTAl8KrsEfCk37BIyNQfOQ">
+        <targetForm xmi:type="expression:Expression" xmi:id="_cTBNAKrsEfCk37BIyNQfOQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+      </formMapping>
+      <overviewFormMapping xmi:type="process:FormMapping" xmi:id="_cTBNAarsEfCk37BIyNQfOQ">
+        <targetForm xmi:type="expression:Expression" xmi:id="_cTBNAqrsEfCk37BIyNQfOQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+      </overviewFormMapping>
+      <contract xmi:type="process:Contract" xmi:id="_cTBNA6rsEfCk37BIyNQfOQ"/>
+      <searchIndexes xmi:type="process:SearchIndex" xmi:id="_cS_X0KrsEfCk37BIyNQfOQ">
+        <name xmi:type="expression:Expression" xmi:id="_cS_X0arsEfCk37BIyNQfOQ" content="" returnTypeFixed="true"/>
+        <value xmi:type="expression:Expression" xmi:id="_cS_X0qrsEfCk37BIyNQfOQ" content="" returnTypeFixed="true"/>
+      </searchIndexes>
+      <searchIndexes xmi:type="process:SearchIndex" xmi:id="_cS_X06rsEfCk37BIyNQfOQ">
+        <name xmi:type="expression:Expression" xmi:id="_cS_X1KrsEfCk37BIyNQfOQ" content="" returnTypeFixed="true"/>
+        <value xmi:type="expression:Expression" xmi:id="_cS_X1arsEfCk37BIyNQfOQ" content="" returnTypeFixed="true"/>
+      </searchIndexes>
+      <searchIndexes xmi:type="process:SearchIndex" xmi:id="_cS_X1qrsEfCk37BIyNQfOQ">
+        <name xmi:type="expression:Expression" xmi:id="_cS_X16rsEfCk37BIyNQfOQ" content="" returnTypeFixed="true"/>
+        <value xmi:type="expression:Expression" xmi:id="_cS_X2KrsEfCk37BIyNQfOQ" content="" returnTypeFixed="true"/>
+      </searchIndexes>
+      <searchIndexes xmi:type="process:SearchIndex" xmi:id="_cS_X2arsEfCk37BIyNQfOQ">
+        <name xmi:type="expression:Expression" xmi:id="_cS_X2qrsEfCk37BIyNQfOQ" content="" returnTypeFixed="true"/>
+        <value xmi:type="expression:Expression" xmi:id="_cS_X26rsEfCk37BIyNQfOQ" content="" returnTypeFixed="true"/>
+      </searchIndexes>
+      <searchIndexes xmi:type="process:SearchIndex" xmi:id="_cS_X3KrsEfCk37BIyNQfOQ">
+        <name xmi:type="expression:Expression" xmi:id="_cS_X3arsEfCk37BIyNQfOQ" content="" returnTypeFixed="true"/>
+        <value xmi:type="expression:Expression" xmi:id="_cS_X3qrsEfCk37BIyNQfOQ" content="" returnTypeFixed="true"/>
+      </searchIndexes>
+    </elements>
     <datatypes xmi:type="process:BooleanType" xmi:id="_ZWr0cI9xEfCeJvFrjMV0Sw" name="Boolean"/>
     <datatypes xmi:type="process:DateType" xmi:id="_ZWsbgI9xEfCeJvFrjMV0Sw" name="Date"/>
     <datatypes xmi:type="process:IntegerType" xmi:id="_ZWsbgY9xEfCeJvFrjMV0Sw" name="Integer"/>
@@ -1252,6 +1281,15 @@
       <styles xmi:type="notation:LineStyle" xmi:id="_ZZ-ZA49xEfCeJvFrjMV0Sw" lineColor="12632256"/>
       <styles xmi:type="notation:FillStyle" xmi:id="_ZZ_AEo9xEfCeJvFrjMV0Sw"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZZ-ZBI9xEfCeJvFrjMV0Sw" width="1187" height="916"/>
+    </children>
+    <children xmi:type="notation:Node" xmi:id="_cUM4wKrsEfCk37BIyNQfOQ" type="2007" element="_cPYDIKrsEfCk37BIyNQfOQ">
+      <children xmi:type="notation:DecorationNode" xmi:id="_cUNf0KrsEfCk37BIyNQfOQ" type="5008"/>
+      <children xmi:type="notation:DecorationNode" xmi:id="_cUNf0arsEfCk37BIyNQfOQ" type="7001"/>
+      <styles xmi:type="notation:DescriptionStyle" xmi:id="_cUM4warsEfCk37BIyNQfOQ"/>
+      <styles xmi:type="notation:FontStyle" xmi:id="_cUM4wqrsEfCk37BIyNQfOQ" fontName="Segoe UI"/>
+      <styles xmi:type="notation:LineStyle" xmi:id="_cUM4w6rsEfCk37BIyNQfOQ"/>
+      <styles xmi:type="notation:FillStyle" xmi:id="_cUOG4KrsEfCk37BIyNQfOQ"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_cUM4xKrsEfCk37BIyNQfOQ" width="800" height="250"/>
     </children>
     <styles xmi:type="notation:DiagramStyle" xmi:id="_ZWpYMY9xEfCeJvFrjMV0Sw"/>
     <edges xmi:type="notation:Connector" xmi:id="_ZfQhoI9xEfCeJvFrjMV0Sw" type="4001" element="_ZfPTgI9xEfCeJvFrjMV0Sw" source="_ZbO9QI9xEfCeJvFrjMV0Sw" target="_ZbVq8I9xEfCeJvFrjMV0Sw" roundedBendpointsRadius="10" routing="Rectilinear" lineColor="12632256">
